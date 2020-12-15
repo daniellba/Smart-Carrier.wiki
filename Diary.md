@@ -5,3 +5,5 @@ Welcome to the Smart-Carrier wiki!
 18/10/20 - receiving electronic components and wood martials for the carrier.
 
 19/10/20 - components test - making sure everything works well.
+
+15/12/20 - First code uploaded to the Arduino, since the compass component died (GY-52) the carrier didn't move; a new component ordered - (HMC5887L).
