@@ -9,3 +9,5 @@ Welcome to the Smart-Carrier wiki!
 08/12/20 - First run with joystick - that run made to make sure there is integration between the components and every thing is connected correctly.
 
 15/12/20 - First code uploaded to the Arduino, since the compass component died (GY-52) the carrier didn't move; a new component ordered - (HMC5887L).
+
+28/12/20 - Cloning Git with Android Studio - started working on the main page of the app.
